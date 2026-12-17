@@ -1,0 +1,4 @@
+events.log
+collector.out
+__pycache__/
+*.zip
